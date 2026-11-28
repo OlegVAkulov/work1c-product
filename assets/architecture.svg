@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="700" viewBox="0 0 940 700"
+     role="img" aria-labelledby="title description" xml:lang="ru">
+  <title id="title">Архитектура Work1C</title>
+  <desc id="description">Разработчик ставит задачу и принимает результат. ИИ-агент работает с общим контекстом в пределах назначенных прав. Ветка разработки проходит проверки в тестовом контуре. Для промышленного контура у агента есть только разрешённое чтение через MCP. Установку выполняет программист.</desc>
+  <defs>
+    <radialGradient id="background" cx="75%" cy="0%" r="75%">
+      <stop stop-color="#272211"/>
+      <stop offset="1" stop-color="#0a0a0c"/>
+    </radialGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M1 1 8 5 1 9" fill="none" stroke="#f3d671" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="940" height="700" fill="url(#background)"/>
+
+  <g font-family="system-ui, Segoe UI, sans-serif">
+    <text x="48" y="72" fill="#f4f4f5" font-size="42" font-weight="700">Архитектура Work1C</text>
+    <text x="48" y="110" fill="#b5b5bf" font-size="22">Общий контекст и два контура работы</text>
+
+    <g fill="#151518" stroke="#33333a" stroke-width="2">
+      <rect x="48" y="151" width="844" height="104" rx="14"/>
+      <rect x="48" y="289" width="844" height="103" rx="14"/>
+      <rect x="48" y="462" width="408" height="188" rx="14"/>
+      <rect x="484" y="462" width="408" height="188" rx="14"/>
+    </g>
+    <g fill="none" stroke="#f3d671" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M470 255V283" marker-end="url(#arrow)"/>
+      <path d="M470 392V426H252V454" marker-end="url(#arrow)"/>
+      <path d="M470 426H688V454" marker-end="url(#arrow)"/>
+    </g>
+    <path d="M470 172V234" stroke="#33333a" stroke-width="2"/>
+
+    <g fill="#f4f4f5" font-size="25" font-weight="700">
+      <text x="76" y="196">Разработчик</text>
+      <text x="498" y="196">ИИ-агент</text>
+      <text x="76" y="335">Общий контекст</text>
+      <text x="76" y="544">Разработка и выпуск</text>
+      <text x="512" y="544">Диагностика через MCP</text>
+    </g>
+    <g fill="#d4d4db" font-size="20">
+      <text x="76" y="229">Ставит задачу и принимает результат</text>
+      <text x="498" y="229">Работает в пределах назначенных прав</text>
+      <text x="76" y="368">Реестр проектов, правила, навыки и история решений</text>
+      <text x="76" y="581">Ветка GitLab, проверки BSL</text>
+      <text x="76" y="611">и сценарии в тестовой базе</text>
+      <text x="512" y="581">Разрешённое чтение для агента</text>
+      <text x="512" y="611">Установку выполняет программист</text>
+    </g>
+    <g fill="#f3d671" font-size="19" font-weight="650">
+      <text x="76" y="502">Тестовый контур</text>
+      <text x="512" y="502">Промышленный контур</text>
+    </g>
+  </g>
+</svg>

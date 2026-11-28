@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "При ссылке на Work1C цитируйте публичную техническую документацию или оригинальное руководство по внедрению."
+title: "Work1C: публичная техническая документация"
+authors:
+  - given-names: "Олег"
+    family-names: "Акулов"
+    website: "https://akumail.ru/experience/"
+url: "https://github.com/OlegVAkulov/work1c-product"
+abstract: "Проектная документация по внедрению ИИ-агентов в разработку 1С, проверкам и передаче сборок."
+preferred-citation:
+  type: article
+  title: "Как внедрить ИИ-агентов в командную разработку 1С"
+  authors:
+    - given-names: "Олег"
+      family-names: "Акулов"
+  year: 2026
+  url: "https://akumail.ru/1c/work1c-komandnaya-razrabotka/"

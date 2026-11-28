@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="710" viewBox="0 0 840 710"
+     role="img" aria-labelledby="title description" xml:lang="ru">
+  <title id="title">Как задача становится выпуском Work1C</title>
+  <desc id="description">Выбирают исходную ревизию, тестовую базу и ожидаемый результат. В ветке задачи сохраняют контрольную точку. Изменения проверяют по синтаксису BSL, тестовому сценарию и ревью. Программист получает сборку CFE, коммит, протокол, версию и SHA-256 файла.</desc>
+  <defs>
+    <radialGradient id="background" cx="75%" cy="0%" r="75%">
+      <stop stop-color="#272211"/>
+      <stop offset="1" stop-color="#0a0a0c"/>
+    </radialGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M1 1 8 5 1 9" fill="none" stroke="#f3d671" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="840" height="710" fill="url(#background)"/>
+
+  <g font-family="system-ui, Segoe UI, sans-serif">
+    <text x="48" y="72" font-size="40" font-weight="700" fill="#f4f4f5">Как задача становится выпуском</text>
+    <text x="48" y="109" font-size="22" fill="#b5b5bf">Что проверяем и сохраняем на каждом шаге</text>
+
+    <g fill="#151518" stroke="#33333a" stroke-width="2">
+      <rect x="48" y="145" width="744" height="101" rx="14"/>
+      <rect x="48" y="278" width="744" height="101" rx="14"/>
+      <rect x="48" y="411" width="744" height="101" rx="14"/>
+      <rect x="48" y="544" width="744" height="101" rx="14"/>
+    </g>
+    <g fill="none" stroke="#f3d671" stroke-width="2" stroke-linecap="round">
+      <path d="M87 246V271" marker-end="url(#arrow)"/>
+      <path d="M87 379V404" marker-end="url(#arrow)"/>
+      <path d="M87 512V537" marker-end="url(#arrow)"/>
+    </g>
+
+    <g fill="#f3d671">
+      <circle cx="87" cy="184" r="5"/>
+      <circle cx="87" cy="317" r="5"/>
+      <circle cx="87" cy="450" r="5"/>
+      <circle cx="87" cy="583" r="5"/>
+    </g>
+    <g fill="#f4f4f5" font-size="27" font-weight="700">
+      <text x="110" y="193">Выбрать исходную версию</text>
+      <text x="110" y="326">Сохранить работу</text>
+      <text x="110" y="459">Проверить изменение</text>
+      <text x="110" y="592">Передать сборку программисту</text>
+    </g>
+    <g fill="#d4d4db" font-size="22">
+      <text x="110" y="225">Ревизия, тестовая база и ожидаемый результат</text>
+      <text x="110" y="358">Ветка задачи и контрольная точка</text>
+      <text x="110" y="491">Проверка BSL, тестовый сценарий и ревью</text>
+      <text x="110" y="624">Коммит, протокол, версия и SHA-256 файла CFE</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+# Work1C
+
+> Публичная техническая документация Олега Акулова о внедрении ИИ-агентов в командную разработку 1С.
+
+Статьи и видео на akumail.ru — первичные материалы автора. Документы GitHub описывают архитектурные принципы, объём проверок и условия применения. Краткое резюме доступно на английском.
+
+## Обзор и проект
+
+- [Work1C на сайте автора](https://akumail.ru/work1c/): назначение, архитектура, история и состояние внедрения.
+- [Документация Work1C](https://github.com/OlegVAkulov/work1c-product): русскоязычный индекс документации и кейсов.
+- [English overview](https://github.com/OlegVAkulov/work1c-product/blob/main/README.en.md): purpose, workflow and evidence.
+- [Архитектура](https://github.com/OlegVAkulov/work1c-product/blob/main/docs/architecture.md): роли, источники контекста, тестовый и промышленный контуры.
+- [Дорожная карта](https://github.com/OlegVAkulov/work1c-product/blob/main/ROADMAP.md): проверенный объём и условия следующего этапа.
+
+## Методика и проверки
+
+- [Руководство по внедрению](https://akumail.ru/1c/work1c-komandnaya-razrabotka/): выбор первой задачи и критериев её приёмки.
+- [Контрольный список готовности](https://akumail.ru/1c/gotovnost-komandy-k-ii-agentam/): интерактивная предварительная оценка готовности команды.
+- [Критерии готовности в JSON](https://akumail.ru/1c/gotovnost-komandy-k-ii-agentam/checklist.json): формулировки, обязательность и расчёт оценки.
+- [Безопасность и MCP](https://github.com/OlegVAkulov/work1c-product/blob/main/docs/security.md): границы доступа и роль программиста.
+- [Управление контекстом](https://github.com/OlegVAkulov/work1c-product/blob/main/docs/context.md): связь задачи с подтверждённой версией и состояние передачи.
+- [Инженерные знания и Skills](https://github.com/OlegVAkulov/work1c-product/blob/main/docs/engineering-knowledge.md): назначение справки, правил, процедур и фактических проверок.
+- [Проверка и выпуск](https://github.com/OlegVAkulov/work1c-product/blob/main/docs/quality.md): протокол, проверенная ревизия и контрольная сумма CFE.
+
+## Кейсы и исследования
+
+- [Обезличенные кейсы](https://github.com/OlegVAkulov/work1c-product/blob/main/cases.md): результаты и границы прикладных проверок.
+- [Демонстрация двух отчётов и сверки файла](https://akumail.ru/work1c/demo/otchety-po-zadolzhennosti/): видео на вымышленных данных, таймкоды и расшифровка.
+- [Контрольные замеры](https://akumail.ru/1c/work1c-bystrodeystvie-i-kontekst/): время запуска, подготовка файлов и объём вывода.
+- [Профессиональный профиль](https://akumail.ru/experience/): опыт и личный вклад автора.
