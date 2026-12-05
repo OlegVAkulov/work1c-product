@@ -4,6 +4,8 @@
 
 Work1C is an internal engineering platform for 1C development teams that use AI agents. I built it and began rolling it out for other 1C developers. It connects GitLab revisions and task context to test evidence and the delivered extension file. This repository contains public technical documentation and anonymized case studies. [Oleg Akulov](https://akumail.ru/experience/) · [Project website](https://akumail.ru/work1c/)
 
+I lead a 1C implementation and development team and work directly on problems raised by accounting, treasury and other departments. When I bring an AI agent into a task, I choose an example the user and I can use to check the result. In my query walkthrough, I show how I check an agent’s draft when a document has no matching record. [Business case studies (Russian)](https://akumail.ru/cases/) · [Worked query example (Russian)](https://akumail.ru/1c/kak-pisat-zaprosy-1c-s-ii/) · [Contact Oleg](https://akumail.ru/#contacts)
+
 The process uses a designated 1C test database for changes. MCP diagnostics in production are read-only for permitted profiles. A developer reviews the evidence and decides whether to install the release. The public demo uses synthetic data to show saved report calculations and extension file verification. [Approach](implementation.md) · [Architecture](docs/architecture.md) · [Demo with transcript](https://akumail.ru/work1c/demo/otchety-po-zadolzhennosti/)
 
 [My LinkedIn post about introducing Work1C (in Russian)](https://www.linkedin.com/feed/update/urn:li:activity:7532364766569467904/)
