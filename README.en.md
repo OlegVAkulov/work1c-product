@@ -10,6 +10,8 @@ The process uses a designated 1C test database for changes. MCP diagnostics in p
 
 [My LinkedIn post about introducing Work1C (in Russian)](https://www.linkedin.com/feed/update/urn:li:activity:7532364766569467904/)
 
-As of 28 November 2026, the published evidence covers an extension delivery, onboarding checks on one workstation, MCP read access for verified profiles, and recovery scenarios on a test bench. An end-to-end run on a colleague's workstation is the next step. [Cases](cases.md) · [Roadmap](ROADMAP.md)
+By 28 November 2026, the published evidence covered an extension delivery, onboarding checks on one workstation, MCP read access for verified profiles, and recovery scenarios on a test bench. An end-to-end run on a colleague's workstation was still ahead. [Cases](cases.md) · [Roadmap](ROADMAP.md)
+
+A colleague connected to the Zernotreyd project from their own workstation and used Work1C to fix a bug that prevented a user from posting a new transfer order without first saving a draft. I compared the versions on two isolated copies of the database. After the fix, the new order posted successfully, and 1C still rejected a quantity change on an already posted order. I estimate that doing this task by hand would have taken five to six times as long as my colleague spent using Work1C. [How we checked the fix (in Russian)](https://akumail.ru/1c/zernotreyd-raschet-hraneniya-work1c/#work1c)
 
 In a separate research project, I study how two local models divide work, review each other's decisions, and verify results with tools. Both projects tie verification to a specific revision. In Work1C, for example, an extension is checked in a designated test database before delivery. [Local Dual LLM Harness](https://github.com/OlegVAkulov/local-dual-llm-harness/tree/release/local-dual-llm-v0.1)
