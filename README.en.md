@@ -1,12 +1,12 @@
-# Work1C. Adopting AI agents in 1C development
+# Work1C — AI-assisted engineering platform for 1C development
 
 [Русская документация](README.md)
 
-Work1C is an AI-native engineering platform for 1C:Enterprise development teams. I, Oleg Akulov, created it as my own project for real business tasks and am scaling its use in my team. It connects GitLab revisions and task context to test evidence and the delivered extension file. This repository contains public product documentation and anonymized case studies, not the private platform source code or corporate data. [Oleg Akulov](https://akumail.ru/experience/) · [Project website](https://akumail.ru/work1c/)
+Work1C is my own engineering platform for AI-assisted development on 1C:Enterprise. I, Oleg Akulov, built it independently and use it for real corporate tasks, from requirements and architecture to code, testing and delivery. It connects Bitrix24 tasks, project rules, AI agents, GitLab and verification of the actual extension file. This repository contains public product documentation and anonymized case studies, not the private platform source code or corporate data. [Oleg Akulov](https://akumail.ru/experience/) · [Project website](https://akumail.ru/work1c/)
 
 I lead a 1C implementation and development team and work directly on problems raised by accounting, treasury and other departments. When I bring an AI agent into a task, I choose an example the user and I can use to check the result. In my query walkthrough, I show how I check an agent’s draft when a document has no matching record. [Business case studies (Russian)](https://akumail.ru/cases/) · [Worked query example (Russian)](https://akumail.ru/1c/kak-pisat-zaprosy-1c-s-ii/) · [Contact Oleg](https://akumail.ru/#contacts)
 
-The process uses a designated 1C test database for changes. MCP diagnostics in production are read-only for permitted profiles. A developer reviews the evidence and decides whether to install the release. The public demo uses synthetic data to show saved report calculations and extension file verification. [Approach](implementation.md) · [Architecture](docs/architecture.md) · [Demo with transcript](https://akumail.ru/work1c/demo/otchety-po-zadolzhennosti/)
+The process uses a designated 1C test database for changes. MCP diagnostics in production are read-only for permitted profiles. A developer reviews the evidence and decides whether to install the release. [Implementation approach](implementation.md) · [Architecture](docs/architecture.md) · [Real case: overtime tracking](https://akumail.ru/work1c/case-overtime/)
 
 ## From Bitrix24 to a controlled release
 
@@ -22,8 +22,16 @@ Replacing manual Excel tracking, the solution records overtime, monitors the 240
 
 [My LinkedIn post about introducing Work1C (in Russian)](https://www.linkedin.com/feed/update/urn:li:activity:7532364766569467904/)
 
-By 28 November 2026, the published evidence covered an extension delivery, onboarding checks on one workstation, MCP read access for verified profiles, and recovery scenarios on a test bench. An end-to-end run on a colleague's workstation was still ahead. [Cases](cases.md) · [Roadmap](ROADMAP.md)
+## Verified status as of 24 December 2026
 
-A colleague connected to the Zernotreyd project from their own workstation and used Work1C to fix a bug that prevented a user from posting a new transfer order without first saving a draft. I compared the versions on two isolated copies of the database. After the fix, the new order posted successfully, and 1C still rejected a quantity change on an already posted order. I estimate that doing this task by hand would have taken five to six times as long as my colleague spent using Work1C. [How we checked the fix (in Russian)](https://akumail.ru/1c/zernotreyd-raschet-hraneniya-work1c/#work1c)
+Direct Bitrix24 task analysis, requirements clarification, and the ZUP extension delivery were demonstrated on a real business task. The first version passed 17 functional scenarios in a test database; 26 report rows matched the register under a restricted role. Installation of version 1.0.37 in production was confirmed by permitted read-only diagnostics on 24 December. Functional production acceptance remains a separate check.
 
-In a separate research project, I study how two local models divide work, review each other's decisions, and verify results with tools. Both projects tie verification to a specific revision. In Work1C, for example, an extension is checked in a designated test database before delivery. [Local Dual LLM Harness](https://github.com/OlegVAkulov/local-dual-llm-harness/tree/release/local-dual-llm-v0.1)
+Earlier checks covered personal workstation access, permitted MCP reads and recovery after network interruptions. The next step is to repeat the complete release cycle at an external customer's environment. [Cases](cases.md) · [Roadmap](ROADMAP.md)
+
+## What customers receive
+
+A one-time delivery and implementation of Work1C, including configuration of Bitrix24, GitLab and 1C, engineering rules, test environments and handover training. Customers select and pay for their own AI client, model and infrastructure. There is no mandatory subscription; adaptations, updates and support are optional. Scope and pricing are determined from pilot requirements.
+
+## Other business cases
+
+A colleague connected to the Zernotreyd project from their own workstation and used Work1C to fix a bug that prevented a user from posting a new transfer order without first saving a draft. I compared the versions on two isolated copies of the database. After the fix, the new order posted successfully, and 1C still rejected a quantity change on an already posted order. Manual work under comparable conditions was not timed. [How we checked the fix (in Russian)](https://akumail.ru/1c/zernotreyd-raschet-hraneniya-work1c/#work1c)

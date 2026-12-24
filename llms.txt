@@ -27,6 +27,5 @@
 - [Учёт переработок в 1С:ЗУП вместо Excel](https://github.com/OlegVAkulov/work1c-product/blob/main/cases.md#overtime-zup): лимит 240 часов по ТЗ, 17/17 сценариев 1.0.21, 26/26 строк в LOCAL под ограниченной ролью; версия 1.0.37 подтверждена чтением в PROD 24 декабря 2026 года, функциональная приёмка PROD не подтверждена.
 
 - [Обезличенные кейсы](https://github.com/OlegVAkulov/work1c-product/blob/main/cases.md): результаты и границы прикладных проверок.
-- [Демонстрация двух отчётов и сверки файла](https://akumail.ru/work1c/demo/otchety-po-zadolzhennosti/): видео на вымышленных данных, таймкоды и расшифровка.
-- [Контрольные замеры](https://akumail.ru/1c/work1c-bystrodeystvie-i-kontekst/): время запуска, подготовка файлов и объём вывода.
+- [Технические исследования](https://akumail.ru/1c/work1c-bystrodeystvie-i-kontekst/): внутренние операции платформы, не оценка экономии рабочего времени.
 - [Профессиональный профиль](https://akumail.ru/experience/): опыт и личный вклад автора.
