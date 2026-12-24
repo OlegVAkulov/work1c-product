@@ -2,11 +2,23 @@
 
 [Русская документация](README.md)
 
-Work1C is an internal engineering platform for 1C development teams that use AI agents. I built it and began rolling it out for other 1C developers. It connects GitLab revisions and task context to test evidence and the delivered extension file. This repository contains public technical documentation and anonymized case studies. [Oleg Akulov](https://akumail.ru/experience/) · [Project website](https://akumail.ru/work1c/)
+Work1C is an AI-native engineering platform for 1C:Enterprise development teams. I, Oleg Akulov, created it as my own project for real business tasks and am scaling its use in my team. It connects GitLab revisions and task context to test evidence and the delivered extension file. This repository contains public product documentation and anonymized case studies, not the private platform source code or corporate data. [Oleg Akulov](https://akumail.ru/experience/) · [Project website](https://akumail.ru/work1c/)
 
 I lead a 1C implementation and development team and work directly on problems raised by accounting, treasury and other departments. When I bring an AI agent into a task, I choose an example the user and I can use to check the result. In my query walkthrough, I show how I check an agent’s draft when a document has no matching record. [Business case studies (Russian)](https://akumail.ru/cases/) · [Worked query example (Russian)](https://akumail.ru/1c/kak-pisat-zaprosy-1c-s-ii/) · [Contact Oleg](https://akumail.ru/#contacts)
 
 The process uses a designated 1C test database for changes. MCP diagnostics in production are read-only for permitted profiles. A developer reviews the evidence and decides whether to install the release. The public demo uses synthetic data to show saved report calculations and extension file verification. [Approach](implementation.md) · [Architecture](docs/architecture.md) · [Demo with transcript](https://akumail.ru/work1c/demo/otchety-po-zadolzhennosti/)
+
+## From Bitrix24 to a controlled release
+
+Work1C now obtains task details directly from Bitrix24: task cards, comments and technical requirements. An agent analyzes the input, identifies questions to clarify and prepares the task for implementation in the selected 1C project. Developers approve requirements and review verification evidence before release.
+
+**Bitrix24 → requirements analysis and clarification → GitLab and 1C context → implementation → LOCAL verification → controlled release → permitted read-only PROD verification.**
+
+## Real business case: overtime tracking in 1C:Payroll and HR (ZUP)
+
+Replacing manual Excel tracking, the solution records overtime, monitors the 240-hour annual limit specified by the business, and reports the remaining balance. Version 1.0.21 passed 17/17 functional test scenarios; 26/26 report rows matched the register in LOCAL under a restricted role. On 24 December 2026, read-only production diagnostics confirmed that version 1.0.37 was installed. This does not establish functional production acceptance of that release.
+
+[Full anonymized case (Russian)](cases.md#overtime-zup)
 
 [My LinkedIn post about introducing Work1C (in Russian)](https://www.linkedin.com/feed/update/urn:li:activity:7532364766569467904/)
 
