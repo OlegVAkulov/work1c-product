@@ -54,3 +54,7 @@ Work1C уже получает сведения непосредственно �
 В другой задаче проверены отчёты по задолженности с учётом договорных сроков. [Разбор прикладной проверки и выпуска](https://akumail.ru/1c/work1c-otchety-po-zadolzhennosti/).
 
 [Руководство на сайте](https://akumail.ru/1c/work1c-komandnaya-razrabotka/) · [Что менялось](CHANGELOG.md) · [Как цитировать](CITATION.cff) · [Указатель материалов](llms.txt)
+
+## Модули Work1C
+
+[Контроль ревью](docs/review-watch.md) · [Диагностика задержек 1С](docs/onec-diagnostics.md)

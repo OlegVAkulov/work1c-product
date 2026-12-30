@@ -35,3 +35,7 @@ A one-time delivery and implementation of Work1C, including configuration of Bit
 ## Other business cases
 
 A colleague connected to the Zernotreyd project from their own workstation and used Work1C to fix a bug that prevented a user from posting a new transfer order without first saving a draft. I compared the versions on two isolated copies of the database. After the fix, the new order posted successfully, and 1C still rejected a quantity change on an already posted order. Manual work under comparable conditions was not timed. [How we checked the fix (in Russian)](https://akumail.ru/1c/zernotreyd-raschet-hraneniya-work1c/#work1c)
+
+## Work1C modules
+
+[Review tracking](docs/review-watch.md) · [1C latency diagnostics](docs/onec-diagnostics.md) (in Russian)
